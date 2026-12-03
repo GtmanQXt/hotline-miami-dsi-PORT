@@ -6,6 +6,27 @@ repositorio) a Nintendo DSi, reescrito en C con libnds. Proyecto de fans, no com
 **Este repositorio no incluye la ROM ni gráficos, sonidos o música del juego.** La ROM
 se genera a partir de la carpeta `Source` con el conversor de `tools/`.
 
+## Basado en
+
+El port usa como base el proyecto de GameMaker Studio 1.4 del repositorio
+[Pi0h1/HotlineMiami.gmx](https://github.com/Pi0h1/HotlineMiami.gmx), en concreto su carpeta
+`Source/GameMaker Studio 1.4`. De ahí el conversor saca las salas, sprites, objetos,
+diálogos y audio.
+
+### Si tienes el port en otro repositorio
+
+Si la carpeta `DSi` está en un repositorio distinto, primero descarga el repositorio
+del código fuente y luego pásale su ruta al conversor:
+
+```bash
+git clone https://github.com/Pi0h1/HotlineMiami.gmx
+cd DSi/tools
+python3 convert.py "/ruta/a/HotlineMiami.gmx/Source/GameMaker Studio 1.4" ../nitrofiles
+```
+
+La ruta puede estar en cualquier sitio: el conversor solo necesita la carpeta
+`GameMaker Studio 1.4`, que es la que contiene `HotlineMiami.project.gmx`.
+
 ## Requisitos
 
 - **Python 3** con **Pillow**: `pip install pillow`
